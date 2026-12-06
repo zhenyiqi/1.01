@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.01 — Privacy Policy</title>
+<meta name="description" content="1.01 is an iOS app for personal trainers and the people they train.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<nav><a class="brand" href="./">1.01</a><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a></nav>
+<h1>Support</h1>
+<h1>1.01 Privacy Policy</h1>
+<p class="muted">Last updated December 5, 2026</p>
+
+<h2>About this policy</h2>
+<p>1.01 collects only what it needs to keep your training log, share it with trainers you choose, and estimate meals from photos when you ask. It has no ads, no analytics or tracking tools, and never sells your data.</p>
+<p>1.01 is an iOS app for personal trainers and the people they train, made by Zhenyi ("we"). This policy covers the 1.01 app and the services it uses.</p>
+
+<h2>What we collect</h2>
+<table>
+<tr><th>Data</th><th>What it is</th><th>Where it's kept</th></tr>
+<tr><td>Account</td><td>Email address and name from Sign in with Apple, Google or email sign-in; a user ID</td><td>Firebase Authentication (Google)</td></tr>
+<tr><td>Your 1.01 ID</td><td>An 8-character code others can use to send you a connection request</td><td>Firebase (Google)</td></tr>
+<tr><td>Training log</td><td>Workouts, food entries (with calories and macros), weight and body measurements, and who logged each entry</td><td>On your phone, and in Firebase so it syncs and can be shared</td></tr>
+<tr><td>Trainer connections</td><td>Which trainers you've connected, what each may see, their plans for you and short messages they send you</td><td>Firebase (Google)</td></tr>
+<tr><td>Trainers' own notes</td><td>A trainer's private comments, students' contact details, payments and reminder settings</td><td>Only on the trainer's phone; never uploaded</td></tr>
+<tr><td>Purchases</td><td>Whether you have 1.01 Pro, via a signed receipt from Apple</td><td>Checked by our server; Apple handles payment, and we never see card details</td></tr>
+<tr><td>Meal estimate count</td><td>How many photo estimates your account has used</td><td>Firebase (Google)</td></tr>
+</table>
+<p>We don't collect your location, contacts, advertising ID or browsing data, and we don't use analytics or crash-reporting tools.</p>
+
+<h2>Meal photos and AI</h2>
+<p>When you ask for a meal estimate, the photo goes to Claude, an AI service by Anthropic, and is not kept by 1.01. The app asks your permission before the first photo is sent, and you can withdraw it at any time in Settings → 1.01 Pro.</p>
+<ul>
+<li><strong>What is sent:</strong> the photo, resized and with its location and camera details removed; any words you typed about the meal; your device language.</li>
+<li><strong>How it travels:</strong> from the app to our server (Google Cloud Functions), then to Anthropic's API. Your name, email and training log are not sent.</li>
+<li><strong>What comes back:</strong> a description of the food with calories, protein, carbs and fat, which you can check and change before saving.</li>
+<li><strong>Storage:</strong> 1.01 doesn't save the photo anywhere. Anthropic processes it under its <a href="https://www.anthropic.com/legal/commercial-terms">commercial terms</a>, does not use it to train its models, and may keep it for a limited time for safety and abuse monitoring.</li>
+<li><strong>Camera and photo library:</strong> 1.01 uses the camera or the photos you pick only for this. It can't see the rest of your library.</li>
+</ul>
+
+<h2>Who sees your data</h2>
+<p>Your training log belongs to you: a trainer sees it only after you connect them, and only the parts you switch on (workouts, food, weight and body). You can change or remove a trainer's access at any time, and our server enforces it.</p>
+<p>We share data only with these services, which process it for us to run the app:</p>
+<table>
+<tr><th>Service</th><th>Why</th></tr>
+<tr><td>Google Firebase (Authentication, Firestore, Cloud Functions)</td><td>Sign-in, storing and syncing your log, running meal estimates</td></tr>
+<tr><td>Anthropic (Claude)</td><td>Meal estimates from photos, only after you agree</td></tr>
+<tr><td>Apple</td><td>Sign in with Apple and 1.01 Pro subscriptions</td></tr>
+</table>
+<p>Some features send data to your own accounts only when you turn them on: Google Sheets (a spreadsheet in your Google Drive that 1.01 creates), Apple Calendar, Apple Notes, and messaging apps such as WeChat or WhatsApp when you send a reminder. We don't sell or rent personal data, and we disclose it to others only if the law requires it.</p>
+
+<h2>Storage, security and deletion</h2>
+<p>Your data is kept until you delete it or ask us to delete your account, which we do within 30 days of your request.</p>
+<ul>
+<li><strong>Where:</strong> on your phone, and on Google Firebase servers that may be outside your country. Data is encrypted in transit and at rest.</li>
+<li><strong>Access:</strong> server rules let only you, and the trainers you've allowed, read your log. Trainers can't change entries you logged yourself.</li>
+<li><strong>Deleting entries:</strong> delete any entry in the app and it's removed from Firebase on the next sync.</li>
+<li><strong>Deleting your account:</strong> email <a href="mailto:zhenyi@mythandmatch.com">zhenyi@mythandmatch.com</a> from the address you sign in with. We delete your account, your log, your 1.01 ID and your estimate count. Trainers keep only what is on their own phone.</li>
+<li><strong>Subscriptions:</strong> cancel in Settings → Apple Account → Subscriptions. Deleting your account doesn't cancel it.</li>
+</ul>
+
+<h2>Your rights and contact</h2>
+<p>You can see, correct, export or delete your data at any time; email <a href="mailto:zhenyi@mythandmatch.com">zhenyi@mythandmatch.com</a> for anything the app doesn't let you do yourself.</p>
+<ul>
+<li><strong>Your rights:</strong> depending on where you live (for example the EU, UK or California), you may have the right to access, correct, delete or move your data and to object to how it's used. We answer requests within 30 days.</li>
+<li><strong>Children:</strong> 1.01 isn't meant for children under 13, and we don't knowingly collect their data.</li>
+<li><strong>Changes:</strong> if this policy changes, we update the date at the top and tell you in the app before a change affects data we already hold.</li>
+<li><strong>Contact:</strong> Zhenyi, <a href="mailto:zhenyi@mythandmatch.com">zhenyi@mythandmatch.com</a>.</li>
+</ul>
+<footer>© 2026 1.01 · <a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></footer>
+</main></body>
+</html>
